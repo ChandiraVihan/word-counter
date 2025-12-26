@@ -7,6 +7,6 @@ def index(request):
 
 
 def counter(request):
-    words = request.GET['text']
+    words = request.POST['text']
     amount = len(words.split())
     return render(request, 'counter.html', {'amount': amount})
